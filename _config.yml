@@ -23,7 +23,9 @@ navbar-links:
   Home: "./index.html"
   Reseach: "research"
   Publications: "publication"
-  Blog: "https://jinhuili-lab.github.io/ReadingRecord/"
+  Blog:
+    - 中文 (Chinese): "/blog_zh/"
+    - English: "/blog_en/"
   #Resources:
   #  - Beautiful Jekyll: "https://beautifuljekyll.com"
   #  - Learn markdown: "https://www.markdowntutorial.com/"
